@@ -1,0 +1,49 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (SDK paths, etc.)
+local.properties
+
+# IntelliJ / Android Studio files
+/.idea/
+/*.iml
+/.cxx/
+
+# Log files
+*.log
+
+# Captures d’écran
+captures/
+
+# Kotlin / Java compiled files
+*.class
+*.dex
+*.apk
+*.ap_
+*.so
+
+# Packages
+*.jar
+*.war
+*.ear
+*.aar
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# OS files
+.DS_Store
+Thumbs.db
+

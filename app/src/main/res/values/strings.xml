@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Verbes Irréguliers</string>
+    <string name="commencer">Commencer</string>
+    <string name="tous_les_verbes">Tous les verbes</string>
+    <string name="quiz">Quiz</string>
+    <string name="traduction">Traduction</string>
+    <string name="valider">Valider</string>
+    <string name="suivant">Question suivante</string>
+</resources>
